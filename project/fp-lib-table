@@ -1,4 +1,7 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "lcsc_footprints") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/footprints.pretty") (options "") (descr "LCSC Manager imported footprints"))
+	(lib (name "ul_93LC46B-E-SN") (type "KiCad") (uri "${KIPRJMOD}/libs/ul_93LC46B-E-SN/KiCADv6/footprints.pretty") (options "") (descr "93LC46B EEPROM - SOIC-8"))
+	(lib (name "ul_IS66WVH16M8DALL-166B1LI") (type "KiCad") (uri "${KIPRJMOD}/libs/ul_IS66WVH16M8DALL-166B1LI/KiCADv6/footprints.pretty") (options "") (descr "IS66WVH16M8DALL PSRAM - BGA-24"))
+	(lib (name "ul_TPS65261RHBR") (type "KiCad") (uri "${KIPRJMOD}/libs/ul_TPS65261RHBR/KiCADv6/footprints.pretty") (options "") (descr "TPS65261 power manager - RHB0032E"))
 )
